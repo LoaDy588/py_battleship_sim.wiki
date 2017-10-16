@@ -1,1 +1,1 @@
-* [Standard Formats](formats.md)
+* [Standard Formats](Standard Formats)
